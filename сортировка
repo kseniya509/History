@@ -1,0 +1,12 @@
+#Сортировка 20-ти чисел по возрастанию на языке Python:
+
+numbers = []
+
+for i in range(20):
+    number = int(input(f"Введите число {i + 1}: "))
+    numbers.append(number)
+
+numbers.sort()
+
+print("Числа по возрастанию:")
+print(numbers)
